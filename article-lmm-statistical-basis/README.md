@@ -1,0 +1,5 @@
+# Statistical Basis of LLM
+
+## Article Summary
+
+This article breaks down how large language models (LLMs) like Claude, ChatGPT, and Gemini actually work — not as reasoning systems, but as statistical ones. It covers the core architectural components (embedding layers, feed-forward networks, attention mechanisms, and transformers) and explains how these pieces work together to predict the next token in a sequence. The article then dives into the statistics behind that prediction process, focusing on cross-entropy loss (how models are trained to minimize prediction error) and perplexity (a more interpretable measure of model uncertainty). The core takeaway: despite their fluent, human-like output, LLMs are fundamentally probabilistic systems that compute likelihoods over possible next tokens rather than "understanding" language the way people do.
